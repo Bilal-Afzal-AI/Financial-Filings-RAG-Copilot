@@ -7,3 +7,7 @@ data/processed/
 .vscode/
 
 
+
+web/node_modules/
+web/.next/
+.vercel/
