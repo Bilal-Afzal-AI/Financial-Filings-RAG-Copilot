@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+streamlit
+python-dotenv
+requests
+beautifulsoup4
+lxml
+pandas
+pymongo
+qdrant-client
+google-generativeai
+pydantic
+langchain-text-splitters
+scikit-learn
